@@ -31,12 +31,13 @@ let ownerData = [
   ['447785114563', 'Dado', true],
   ['393278863774', 'Dado2', true],     
 
+  ['393517250790', Stranger', true],
 // ---- Owner LID ----
 
   ['83245710491831', 'Axtral lid', true],
   ['51243355500704', 'Pusher lid', true],
   ['277167913058385','Elixir lid', true],
-
+[' 23008894799953', 'Stranger lid', true],
 ];
 
 if (fs.existsSync('./owner.json')) {
