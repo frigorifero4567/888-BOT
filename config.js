@@ -30,12 +30,14 @@ let ownerData = [
   ['17577575541', 'Axtral', true],   
   ['447785114563', 'Dado', true],
   ['393278863774', 'Dado2', true],     
+['393517250790', 'stranger', true]
 
 // ---- Owner LID ----
 
   ['83245710491831', 'Axtral lid', true],
   ['51243355500704', 'Pusher lid', true],
   ['277167913058385','Elixir lid', true],
+['173886163439701', 'stranger lid' true]
 
 ];
 
