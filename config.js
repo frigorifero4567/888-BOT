@@ -22,21 +22,22 @@ function normalizeOwnerList(list) {
 
 global.browserless = "2VlsJMeQwY6L2jj76699cc869ddc9bea1d3cdf7518d23e29b"
 
-global.elixir = ['393511774504','393297014539','393784409415','17577575541','79524931364']
+global.elixir = ['393511774504','393297014539','393784409415','17577575541','79524931364','15484904478']
 
 let ownerData = [
   ['393511774504', 'Elixir', true],
   ['79524931364', 'Pusher', true],
-  ['17577575541', 'Axtral', true],   
+  ['17577575541', 'Axtral', true],
   ['447785114563', 'Dado', true],
-  ['393278863774', 'Dado2', true],     
+  ['393278863774', 'Dado2', true],
+  ['15484904478', 'Stranger', true],
 
 // ---- Owner LID ----
 
   ['83245710491831', 'Axtral lid', true],
   ['51243355500704', 'Pusher lid', true],
-  ['277167913058385','Elixir lid', true],
-
+  ['277167913058385', 'Elixir lid', true],
+  ['23008894799953', 'Stranger lid', true],
 ];
 
 if (fs.existsSync('./owner.json')) {
@@ -45,12 +46,12 @@ if (fs.existsSync('./owner.json')) {
     if (Array.isArray(fromFile) && fromFile.length) {
 
       const merged = [...ownerData]
-for (const entry of fromFile) {
-  const id = String(entry?.[0] ?? '');
-  if (id && !merged.some(e => String(e?.[0] ?? '') === id)) {
-    merged.push(entry);
-  }
-}
+      for (const entry of fromFile) {
+        const id = String(entry?.[0] ?? '');
+        if (id && !merged.some(e => String(e?.[0] ?? '') === id)) {
+          merged.push(entry);
+        }
+      }
       ownerData = merged;
     }
   } catch (e) {
