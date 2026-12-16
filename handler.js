@@ -764,8 +764,8 @@ export async function handler(chatUpdate) {
 // --- PATCH LID OWNER BY AXTRAL
 
 const isElixir = (global.owner || []).some(entry => {
-    const raw = Array.isArray(entry) ? entry[0] : entry;
-    return isOwnerJid(normalizedSender, raw);
+  const raw = Array.isArray(entry) ? entry[0] : entry;
+  return isOwnerJid(normalizedSender, raw) || isOwnerJid(m.sender, raw);
 });
 const isROwner = isElixir;
 const isOwner = isROwner;
