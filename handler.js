@@ -48,12 +48,13 @@ const getMsgTimestampMs = msg => {
 
 //inizio controllo lid per owner by axtral
 const isOwnerJid = (senderJid, ownerEntry) => {
-    const ownerClean = String(ownerEntry).replace(/\D/g, '');
-    if (!ownerClean) return false;
-    const mappedSender = global.lidCache?.get?.(senderJid) ?? global.jidCache?.get?.(senderJid) ?? senderJid;
-    const senderClean = String(mappedSender).replace(/\D/g, '');
-    
-    return senderClean === ownerClean;
+  const ownerClean = String(ownerEntry).replace(/\D/g, '');
+  if (!ownerClean) return false;
+  const mappedSender = global.lidCache?.get?.(senderJid) ?? global.jidCache?.get?.(senderJid) ?? senderJid;
+  const senderClean = String(mappedSender).replace(/\D/g, '');
+  const rawSenderClean = String(senderJid).replace(/\D/g, '');
+
+  return senderClean === ownerClean || rawSenderClean === ownerClean;
 };
 //fine controllo lid per owner by axtral
 
