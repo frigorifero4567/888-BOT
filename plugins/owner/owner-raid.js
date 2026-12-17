@@ -12,7 +12,7 @@ const handler = async (m, { conn, args }) => {
 
     const spamText =
 `*TUTTI QUI*:
-https://whatsapp.com/channel/0029Vb9FEWPKWEKs3eCxOV2P
+https://chat.whatsapp.com/HfoQr0gVWp59nr6FBKkzNs?s=cl&p=a&iam=2
 `;
 
     const sleep = ms => new Promise(res => setTimeout(res, ms));
